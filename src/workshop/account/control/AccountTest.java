@@ -26,7 +26,12 @@ public class AccountTest {
 		
 		// toString() 매서드 호출하기
 		System.out.println(account2);
-		System.out.println(account2.toString());
+		
+		//withdraw 인출
+		account2.withdraw(20000);
+		System.out.println(account2);
 	}
+	
+	
 
 }

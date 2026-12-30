@@ -17,8 +17,14 @@ public class TestIntArray {
 		System.out.println("기존 for Loop를 사용");
 		for(int idx=0;idx < numbers.length;idx++) {
 			numbers[idx] = idx + 1;
-			System.out.println(nubmers[idx]);
+			System.out.println(numbers[idx]);
 		}
+		System.out.println("Enhanced for Loop 사용");
+		for(int val : numbers) {
+			System.out.println(val);
+		}
+		
+		
 		
 		//int 타입의 배열을 선언
 		int[] nums;
